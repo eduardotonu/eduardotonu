@@ -97,7 +97,7 @@ Cybersecurity is the direction I want to take, and I'm being honest about the st
 ## 📡 Recent activity
 
 <!--ACTIVITY:START-->
-- Fresh repos coming soon.
+- [`heist-city-releases`](https://github.com/eduardotonu/heist-city-releases): Instaladores e atualizações do Heist City _(updated 2026-12-02)_
 <!--ACTIVITY:END-->
 
 <sub>This section refreshes itself daily with my most recently updated public repositories.</sub>
