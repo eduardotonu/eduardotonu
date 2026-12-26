@@ -97,7 +97,7 @@ A cibersegurança é a direção que quero seguir, e sou honesto sobre o ponto d
 ## 📡 Atividade recente
 
 <!--ACTIVITY:START-->
-- [`heist-city-releases`](https://github.com/eduardotonu/heist-city-releases): Instaladores e atualizações do Heist City _(atualizado 2026-12-24)_
+- [`heist-city-releases`](https://github.com/eduardotonu/heist-city-releases): Instaladores e atualizações do Heist City _(atualizado 2026-12-26)_
 <!--ACTIVITY:END-->
 
 <sub>Esta secção atualiza-se sozinha todos os dias com os meus repositórios públicos mais recentes.</sub>
